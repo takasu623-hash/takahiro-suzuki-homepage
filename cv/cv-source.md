@@ -93,6 +93,7 @@ author: "Takahiro Suzuki, M.D., M.P.H."
 | 2025 | CVIT Travel Grant for Young Members Attending International Scientific Meetings (Sapporo Fund), ESC Congress 2025 | Japanese Association of Cardiovascular Intervention and Therapeutics |
 | 2026 | The 5th CVIT Academic Support (Research Grant Program) | Japanese Association of Cardiovascular Intervention and Therapeutics |
 | 2026 | Young Research Support Program of the St. Luke's Health Science Research Fund (YR2025-02) | St. Luke's International Hospital, Tokyo, Japan |
+| 2026 | Overseas Study Grant (FY2026) | Kanzawa Medical Research Foundation, Matsumoto, Japan |
 
 ---
 

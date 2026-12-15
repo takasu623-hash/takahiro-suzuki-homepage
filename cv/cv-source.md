@@ -125,63 +125,65 @@ author: "Takahiro Suzuki, M.D., M.P.H."
 
 ### 2026
 
-1. [Suzuki T]{.cv-name}, Asano T, Shinozaki T, Kohsaka S, Nakashima T, Ono M, Mizuno A, Aoki J; J-PVAD Investigators. Prognostic implications of bleeding and ischemic complications in acute myocardial infarction-related cardiogenic shock managed with microaxial flow pump. *Circ Cardiovasc Interv*. 2026;19:e015676.
+1. [Suzuki T]{.cv-name}, Mizuno A, Yoneoka D, Sumita Y, Yasui H, Noma S, Nakaya T, Tsukada Y, Aoki J. Patient- and facility-level area deprivation and mortality after acute myocardial infarction in Japan. *J Am Heart Assoc*. 2026. In press.
 
-2. [Suzuki T]{.cv-name}, Shiraishi Y, Kohsaka S, Yoneoka D, Ueda I, Ohata T, Numasawa Y, Matsumura K, Shimoji K, Sawano M, Ieda M. Nonfatal adverse events and risk for subsequent mortality in patients undergoing percutaneous coronary intervention. *JACC Cardiovasc Interv*. 2026. doi:10.1016/j.jcin.2026.02.010
+2. [Suzuki T]{.cv-name}, Asano T, Shinozaki T, Kohsaka S, Nakashima T, Ono M, Mizuno A, Aoki J; J-PVAD Investigators. Prognostic implications of bleeding and ischemic complications in acute myocardial infarction-related cardiogenic shock managed with microaxial flow pump. *Circ Cardiovasc Interv*. 2026;19:e015676.
 
-3. [Suzuki T]{.cv-name}, Yasaka M, Wada F, Ide R, Suzuki K, Kohsaka S. Subsequent thromboembolic and bleeding events in patients with major bleeding while on factor Xa inhibitors. *Circ Rep*. 2026;8(8):1370–1372. doi:10.1253/circrep.CR-26-0099
+3. [Suzuki T]{.cv-name}, Shiraishi Y, Kohsaka S, Yoneoka D, Ueda I, Ohata T, Numasawa Y, Matsumura K, Shimoji K, Sawano M, Ieda M. Nonfatal adverse events and risk for subsequent mortality in patients undergoing percutaneous coronary intervention. *JACC Cardiovasc Interv*. 2026. doi:10.1016/j.jcin.2026.02.010
+
+4. [Suzuki T]{.cv-name}, Yasaka M, Wada F, Ide R, Suzuki K, Kohsaka S. Subsequent thromboembolic and bleeding events in patients with major bleeding while on factor Xa inhibitors. *Circ Rep*. 2026;8(8):1370–1372. doi:10.1253/circrep.CR-26-0099
 
 ### 2025
 
-3. [Suzuki T]{.cv-name}, Fukui S, Yoneoka D, Aoki J, Fujiwara T. Blood pressure after changes in light-to-moderate alcohol consumption in women and men: longitudinal Japanese annual checkup analysis. *J Am Coll Cardiol*. 2025;86(21):2031–2044.
+5. [Suzuki T]{.cv-name}, Fukui S, Yoneoka D, Aoki J, Fujiwara T. Blood pressure after changes in light-to-moderate alcohol consumption in women and men: longitudinal Japanese annual checkup analysis. *J Am Coll Cardiol*. 2025;86(21):2031–2044.
 
-4. [Suzuki T]{.cv-name}, Fukui S, Shinozaki T, Asano T, Yoshida T, Aoki J, Mizuno A. Lipid profiles after changes in alcohol consumption among adults undergoing annual checkups. *JAMA Netw Open*. 2025;8:e250583.
+6. [Suzuki T]{.cv-name}, Fukui S, Shinozaki T, Asano T, Yoshida T, Aoki J, Mizuno A. Lipid profiles after changes in alcohol consumption among adults undergoing annual checkups. *JAMA Netw Open*. 2025;8:e250583.
 
-5. [Suzuki T]{.cv-name}, Kohsaka S, Spertus JA, Shoji S, Shiraishi Y, Ikemura N, Nakamaru R, Ohata T, Kodaira M, Ueda I, Noma S, Numasawa Y, Ieda M. Risk-stratified prognostic implications of contrast-associated acute kidney injury after percutaneous coronary intervention. *JACC Adv*. 2025;4:101899.
+7. [Suzuki T]{.cv-name}, Kohsaka S, Spertus JA, Shoji S, Shiraishi Y, Ikemura N, Nakamaru R, Ohata T, Kodaira M, Ueda I, Noma S, Numasawa Y, Ieda M. Risk-stratified prognostic implications of contrast-associated acute kidney injury after percutaneous coronary intervention. *JACC Adv*. 2025;4:101899.
 
-6. [Suzuki T]{.cv-name}, Kohsaka S, Shoji S, Shiraishi Y, Sawano M, Ohata T, Yoneoka D, Asano T, Nakamaru R, Noma S, Ueda I, Numasawa Y, Ieda M. Prognostic implications of hemoglobin drop with and without overt bleeding after percutaneous coronary intervention. *JACC Asia*. 2025;5:1590–1601.
+8. [Suzuki T]{.cv-name}, Kohsaka S, Shoji S, Shiraishi Y, Sawano M, Ohata T, Yoneoka D, Asano T, Nakamaru R, Noma S, Ueda I, Numasawa Y, Ieda M. Prognostic implications of hemoglobin drop with and without overt bleeding after percutaneous coronary intervention. *JACC Asia*. 2025;5:1590–1601.
 
-7. [Suzuki T]{.cv-name}, Mori Y, Spertus JA, Ikemura N, Mizuno A, Asano T, Kijima Y, Yoneoka D, Wada H, Yamaji K, Amano T, Kozuma K, Kohsaka S. Left-digit bias in serum creatinine levels and contrast administration: a nationwide cohort study using a Japanese percutaneous coronary intervention registry. *J Am Heart Assoc*. 2025;14:e041252.
+9. [Suzuki T]{.cv-name}, Mori Y, Spertus JA, Ikemura N, Mizuno A, Asano T, Kijima Y, Yoneoka D, Wada H, Yamaji K, Amano T, Kozuma K, Kohsaka S. Left-digit bias in serum creatinine levels and contrast administration: a nationwide cohort study using a Japanese percutaneous coronary intervention registry. *J Am Heart Assoc*. 2025;14:e041252.
 
-8. [Suzuki T]{.cv-name}, Haberlen S, Peterson TE, Palella F, Budoff MJ, Witt MD, Magnani JW, Post WS. Coronary artery calcium and all-cause mortality in the Multicenter AIDS Cohort Study. *Atherosclerosis*. 2025;404:119181.
+10. [Suzuki T]{.cv-name}, Haberlen S, Peterson TE, Palella F, Budoff MJ, Witt MD, Magnani JW, Post WS. Coronary artery calcium and all-cause mortality in the Multicenter AIDS Cohort Study. *Atherosclerosis*. 2025;404:119181.
 
-9. [Suzuki T]{.cv-name}, Kitai T, Kohno T, Kohsaka S, Mizuno A. Quality metrics for heart failure — a guideline-driven indicator development using a modified Delphi process and its applicability to contemporary Japanese practice. *Circ J*. 2025. doi:10.1253/circj.CJ-24-0971
+11. [Suzuki T]{.cv-name}, Kitai T, Kohno T, Kohsaka S, Mizuno A. Quality metrics for heart failure — a guideline-driven indicator development using a modified Delphi process and its applicability to contemporary Japanese practice. *Circ J*. 2025. doi:10.1253/circj.CJ-24-0971
 
-10. [Suzuki T]{.cv-name}, Fujiwara T, Tabuchi T. Social network diversity and COVID-19 infection and severity risk: a longitudinal population study. *Front Public Health*. 2025;13:1730268.
+12. [Suzuki T]{.cv-name}, Fujiwara T, Tabuchi T. Social network diversity and COVID-19 infection and severity risk: a longitudinal population study. *Front Public Health*. 2025;13:1730268.
 
 ### 2024
 
-11. [Suzuki T]{.cv-name}, Asano T, Yoneoka D, Ono M, Miyata K, Kanie T, Takaoka M, Saito A, Nishihata Y, Kijima Y, Mizuno A. Impact of off-hours admissions in STEMI-related cardiogenic shock managed with microaxial flow pump — insights from J-PVAD. *EuroIntervention*. 2024;20:987–995.
+13. [Suzuki T]{.cv-name}, Asano T, Yoneoka D, Ono M, Miyata K, Kanie T, Takaoka M, Saito A, Nishihata Y, Kijima Y, Mizuno A. Impact of off-hours admissions in STEMI-related cardiogenic shock managed with microaxial flow pump — insights from J-PVAD. *EuroIntervention*. 2024;20:987–995.
 
-12. [Suzuki T]{.cv-name}, Mizuno A, Yoneoka D, Nakashima T, Matoba T, Node K, Yonemoto N, Tahara Y, Kobayashi Y, Ikeda T. Left-digit bias in out-of-hospital cardiac arrest: the JCS-ReSS study. *PLoS One*. 2024;19:e0305577.
+14. [Suzuki T]{.cv-name}, Mizuno A, Yoneoka D, Nakashima T, Matoba T, Node K, Yonemoto N, Tahara Y, Kobayashi Y, Ikeda T. Left-digit bias in out-of-hospital cardiac arrest: the JCS-ReSS study. *PLoS One*. 2024;19:e0305577.
 
-13. [Suzuki T]{.cv-name}, Aoki J, Abe K, Asano T, Yoneoka D, Sato S, Rewley J, Miyata K, Ono M, Saito A, Kanie T, Okui K, Takahashi A, Isa K, Takasago S, Shiina Y, Nishihata Y, Niinuma H, Masuda K, Kijima Y, Nishida H, Komiyama N, Sugibuchi K, Suzuki Y, Igarashi A, Suzumura S, Tsurugi N, Okamura D, Mizuno A, FOOTSTEPS Investigators. Rationale and trial design of feedbacks using behavioural economic theories on STEP counts (FOOTSTEPS) trial in patients with cardiovascular disease. *CJC Open*. 2024;7:535–544.
+15. [Suzuki T]{.cv-name}, Aoki J, Abe K, Asano T, Yoneoka D, Sato S, Rewley J, Miyata K, Ono M, Saito A, Kanie T, Okui K, Takahashi A, Isa K, Takasago S, Shiina Y, Nishihata Y, Niinuma H, Masuda K, Kijima Y, Nishida H, Komiyama N, Sugibuchi K, Suzuki Y, Igarashi A, Suzumura S, Tsurugi N, Okamura D, Mizuno A, FOOTSTEPS Investigators. Rationale and trial design of feedbacks using behavioural economic theories on STEP counts (FOOTSTEPS) trial in patients with cardiovascular disease. *CJC Open*. 2024;7:535–544.
 
-14. [Suzuki T]{.cv-name}, Yasui H, Yoshida T, Noma S, Ohmori T, Iizuka G, Nakayama T, Kondo N, Tsukada YT, Mizuno A. Exploratory online survey regarding perceptions of health inequities influenced by social determinants of health among cardiovascular disease patients. *Int Heart J*. 2024;65:881–888.
+16. [Suzuki T]{.cv-name}, Yasui H, Yoshida T, Noma S, Ohmori T, Iizuka G, Nakayama T, Kondo N, Tsukada YT, Mizuno A. Exploratory online survey regarding perceptions of health inequities influenced by social determinants of health among cardiovascular disease patients. *Int Heart J*. 2024;65:881–888.
 
-15. [Suzuki T]{.cv-name}, Nagasu H, Ebara T, Kagiyama N, Kishi T, Yano Y, Kario K, Nishiyama A, Arima H, Kawai F, Shibata S, Node K, Mizuno A. Unraveling the implications of digit bias in digital health — a literature review. *Intern Med*. 2024. doi:10.2169/internalmedicine.4666-24
+17. [Suzuki T]{.cv-name}, Nagasu H, Ebara T, Kagiyama N, Kishi T, Yano Y, Kario K, Nishiyama A, Arima H, Kawai F, Shibata S, Node K, Mizuno A. Unraveling the implications of digit bias in digital health — a literature review. *Intern Med*. 2024. doi:10.2169/internalmedicine.4666-24
 
-16. [Suzuki T]{.cv-name}, Miyashita M, Kohno T, Rewley J, Igarashi N, Aoyama M, Higashitani M, Kawamatsu N, Kitai T, Shibata T, Takei M, Nochioka K, Nakazawa G, Shiomi H, Tateno S, Anzai T, Mizuno A. Bereaved family members' perspectives on quality of death in deceased acute cardiovascular disease patients compared with cancer patients — a comparison of the J-HOPE3 study and the quality of palliative care in heart disease (Q-PACH) study. *BMC Palliat Care*. 2024;23:188.
+18. [Suzuki T]{.cv-name}, Miyashita M, Kohno T, Rewley J, Igarashi N, Aoyama M, Higashitani M, Kawamatsu N, Kitai T, Shibata T, Takei M, Nochioka K, Nakazawa G, Shiomi H, Tateno S, Anzai T, Mizuno A. Bereaved family members' perspectives on quality of death in deceased acute cardiovascular disease patients compared with cancer patients — a comparison of the J-HOPE3 study and the quality of palliative care in heart disease (Q-PACH) study. *BMC Palliat Care*. 2024;23:188.
 
-17. [Suzuki T]{.cv-name}, Rewley J, Sugibuchi K, Suzuki Y, Suzumura S, Tsurugi N, Okamura D, Node K, Mizuno A. Feedbacks using behavioral economic theories on STEP counts in cardiovascular disease patients (FOOTSTEPS) using novel daily step counts retrieving system. *Int Heart J*. 2024;65:100–108.
+19. [Suzuki T]{.cv-name}, Rewley J, Sugibuchi K, Suzuki Y, Suzumura S, Tsurugi N, Okamura D, Node K, Mizuno A. Feedbacks using behavioral economic theories on STEP counts in cardiovascular disease patients (FOOTSTEPS) using novel daily step counts retrieving system. *Int Heart J*. 2024;65:100–108.
 
 ### 2023
 
-18. [Suzuki T]{.cv-name}, Kishi T, Ishida M, Rewley J, Node K, Mizuno A. The time trend of information seeking behavior about salt reduction using Google Trends: infodemiological study in Japan. *Hypertens Res*. 2023. doi:10.1038/s41440-023-01283-1
+20. [Suzuki T]{.cv-name}, Kishi T, Ishida M, Rewley J, Node K, Mizuno A. The time trend of information seeking behavior about salt reduction using Google Trends: infodemiological study in Japan. *Hypertens Res*. 2023. doi:10.1038/s41440-023-01283-1
 
-19. [Suzuki T]{.cv-name}, Mizuno A, Kishi T, Rewley J, Matsumoto C, Sahashi Y, Ishida M, Sanada S, Fukuda M, Sugimoto T, Hirano M, Node K. Impact of tweet content on the number of retweets — "Tweet the Meeting 2022". *Circ Rep*. 2023. doi:10.1253/circrep.CR-23-0043
+21. [Suzuki T]{.cv-name}, Mizuno A, Kishi T, Rewley J, Matsumoto C, Sahashi Y, Ishida M, Sanada S, Fukuda M, Sugimoto T, Hirano M, Node K. Impact of tweet content on the number of retweets — "Tweet the Meeting 2022". *Circ Rep*. 2023. doi:10.1253/circrep.CR-23-0043
 
-20. [Suzuki T]{.cv-name}, Mizuno A, Yasui H, Noma S, Ohmori T, Rewley J, Kawai F, Nakayama T, Kondo N, Tsukada YT. Scoping review of screening and assessment tools for social determinants of health in the field of cardiovascular disease. *Circ J*. 2023. doi:10.1253/circj.CJ-23-0443
+22. [Suzuki T]{.cv-name}, Mizuno A, Yasui H, Noma S, Ohmori T, Rewley J, Kawai F, Nakayama T, Kondo N, Tsukada YT. Scoping review of screening and assessment tools for social determinants of health in the field of cardiovascular disease. *Circ J*. 2023. doi:10.1253/circj.CJ-23-0443
 
 ### 2022
 
-21. [Suzuki T]{.cv-name}, Matsuo T, Kijima Y, Hasegawa R, Ishikawa K, Yamanaka M, Kawai F, Komiyama N, Mori N. Acute heart failure associated with toxic shock syndrome due to methicillin-susceptible *Staphylococcus aureus* during the postpartum period: case report and systematic literature review. *BMC Cardiovasc Disord*. 2022;22:452.
+23. [Suzuki T]{.cv-name}, Matsuo T, Kijima Y, Hasegawa R, Ishikawa K, Yamanaka M, Kawai F, Komiyama N, Mori N. Acute heart failure associated with toxic shock syndrome due to methicillin-susceptible *Staphylococcus aureus* during the postpartum period: case report and systematic literature review. *BMC Cardiovasc Disord*. 2022;22:452.
 
 ### 2021
 
-22. [Suzuki T]{.cv-name}, Okamoto T, Kawai F, Okuyama S, Fukuda K. Hemolytic anemia after acute hepatitis B virus infection: a case report and systematic review. *Intern Med*. 2021. doi:10.2169/internalmedicine.6878-20
+24. [Suzuki T]{.cv-name}, Okamoto T, Kawai F, Okuyama S, Fukuda K. Hemolytic anemia after acute hepatitis B virus infection: a case report and systematic review. *Intern Med*. 2021. doi:10.2169/internalmedicine.6878-20
 
-23. [Suzuki T]{.cv-name}, Ishikawa K, Matsuo T, Kijima Y, Aoyagi H, Kawai F, Komiyama N, Mori N. Pacemaker infection and endocarditis due to *Parvimonas micra*: a case report and systematic review. *Anaerobe*. 2021;72:102459.
+25. [Suzuki T]{.cv-name}, Ishikawa K, Matsuo T, Kijima Y, Aoyagi H, Kawai F, Komiyama N, Mori N. Pacemaker infection and endocarditis due to *Parvimonas micra*: a case report and systematic review. *Anaerobe*. 2021;72:102459.
 
 ---
 
